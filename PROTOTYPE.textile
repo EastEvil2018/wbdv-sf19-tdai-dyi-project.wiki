@@ -1,0 +1,28 @@
+Description:
+
+Our prototype chooses Spotify Web API (https://developer.spotify.com/documentation/web-api) as our third API, which you can search for a list of information about album, artist, playlist and track from Spotify Catalog information.
+
+Criteria:
+
+For now, our prototype has the choice of item types for user to choose, they are album, artist, playlist and track, as mentioned in search API for Spotify, and we return items which any field of it includes your typed keyword. For example, if you type "Rap" in the keyword and choose "album", we return all items which any field of it includes "Rap", case insensitive.
+
+Summery results:
+
+We display the summary results as a list.
+
+Details results:
+
+We use Modal to render our results, and also provide Spotify link to your result, which you can choose and navigate to its Spotify URL.
+
+Heroku Link:
+
+Since we choose a server-side method to get the authentication from the Spotify API, we also build a Java Spring Server link.
+
+Spring Server link: 
+
+https://wbdv-sf19-project-java-server.herokuapp.com/
+
+Client Side Link:
+
+https://wbdv-sf19-tdai-dyi-project.herokuapp.com/
+
