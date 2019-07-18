@@ -8,7 +8,7 @@ For now, our prototype has the choice of item types for user to choose, they are
 
 Summery results:
 
-We display the summary results as a list.
+We display the summary results as a list, the limits is 20 for now. (We will expand it in later version)
 
 Details results:
 
